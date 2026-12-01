@@ -19,7 +19,7 @@ const PROGRAM={
     },
     {
      "t": "Контрольная 2",
-     "u": "index.html"
+     "u": "https://programmer123454321.github.io/world-of-tanks2/"
     }
    ]
   },
