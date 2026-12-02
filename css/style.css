@@ -55,3 +55,10 @@ section {
   max-height: 150px;
   object-fit: contain
 }
+
+.nav {
+  flex-direction: column;
+  width: fit-content;
+
+
+}
